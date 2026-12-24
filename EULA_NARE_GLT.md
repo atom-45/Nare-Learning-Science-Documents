@@ -263,7 +263,7 @@ If you have any questions, concerns, feedback, or legal inquiries regarding this
 * **Developer:** Matome Modiba  
 * **Application:** Nare: Grow & Learn Together (The School Assistant Application) 
 * **Platform:** Android (Grade 8 to Grade 12 Learning Assistant)  
-* **Support Email:** support@theschoolassistant.app *(or your designated support address)*  
+* **Support Email:** pastrysweetdelights34@gmail.com*  
 
 ---
 
